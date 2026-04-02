@@ -96,3 +96,20 @@ FileOperator.py: 封装文件读取和写入功能。
 ./points/testdata/data1 为BlockA_FULLA.txt测试数据
 ./points/testdata/data2 为BlockB_FULL.txt测试数据
 ./points/testdata/resultdata 为分类完成后的点云数据
+
+## 7. 切换到你的目标仓库（ICESat-2 / CGTC-Net）
+
+你说得对，这个仓库是一个旧的 SVM 点云分类示例，不适合作为你前面那套 ICESat-2 双任务开发基座。
+
+建议直接切换到你真正要用的仓库（例如 `Pointnet_Pointnet2_pytorch-master`），推荐步骤：
+
+1. 备份当前目录（可选）
+   - `cd /workspace && mv PointCloudSVMDemo PointCloudSVMDemo_backup`
+2. 克隆你的目标仓库
+   - `git clone <你的仓库地址> Pointnet_Pointnet2_pytorch-master`
+3. 进入目标仓库并创建工作分支
+   - `cd Pointnet_Pointnet2_pytorch-master`
+   - `git checkout -b feat/icesat2-cgtc-net`
+4. 将后续开发都放在新仓库进行（数据处理、DataLoader、CGTC-Net、训练测试脚本）。
+
+如果你把“目标仓库 URL + 默认分支名”发给我，我可以下一步按你的交接说明直接在那个仓库落地完整代码。
